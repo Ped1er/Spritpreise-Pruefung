@@ -1,0 +1,12 @@
+﻿Datum;Kilometerstand;Liter;Betrag;Tankstelle;Davor vergessen;Notiz
+2026-07-18;50610;42,70;74,30;Muster-Tank Nord;;
+2026-08-01;51190;40,02;69,63;Muster-Tank Nord;;Urlaub
+2026-08-15;51800;43,31;75,79;Muster-Tank Süd;;
+2026-08-29;52400;45,00;79,20;Muster-Tank Süd;;
+2026-09-12;53100;42,09;73,24;Muster-Tank Nord;;
+2026-10-24;54800;42,60;74,55;Muster-Tank Nord;;
+2026-11-07;55410;43,31;76,23;Muster-Tank Nord;;"Text mit; Semikolon"
+2031-01-01;56000;40,00;70,00;;;
+2026-11-21;;41,00;71,34;;;
+2026-11-22;56100;viel;70,00;;;
+2026-01-15;55000;40,00;68,00;;;

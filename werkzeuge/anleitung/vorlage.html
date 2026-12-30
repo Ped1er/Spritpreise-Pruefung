@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spritpreise 1.11 prüfen</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f6;--fl:#fff;--tx:#1b211e;--ne:#59635d;--li:#d5dbd7;--ak:#17624a;--ok:#1c7043;--fe:#b3261e;--fes:#fdf0ee;--wa:#7a5200;--was:#fdf5e2}
+@media(prefers-color-scheme:dark){:root{--bg:#141816;--fl:#1d2320;--tx:#e6ebe8;--ne:#a3aea8;--li:#38413c;--ak:#7fd0b0;--ok:#7bd29b;--fe:#ffb4ab;--fes:#372020;--wa:#f0c56c;--was:#2f2816}}
+*{box-sizing:border-box}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,"Noto Sans",sans-serif}
+.rahmen{display:grid;grid-template-columns:270px minmax(0,1fr);max-width:1240px;margin:auto}
+nav{position:sticky;top:0;height:100vh;overflow:auto;padding:20px 12px 20px 16px;border-right:1px solid var(--li)}
+nav a{display:grid;grid-template-columns:22px 1fr auto;gap:6px;padding:5px 8px;border-radius:6px;color:inherit;text-decoration:none;font-size:14px;line-height:1.35}
+nav a:hover{background:var(--fl)}nav b{color:var(--ak)}nav i{font-style:normal;color:var(--ne);font-variant-numeric:tabular-nums}nav i.voll{color:var(--ok)}nav i.schlecht{color:var(--fe);font-weight:600}
+main{padding:32px 32px 120px;min-width:0}
+h1{font-size:30px;line-height:1.2;margin:0 0 12px}h2{font-size:23px;line-height:1.3;margin:0 0 8px}h2 span,h3 span{color:var(--ak)}h3{font-size:17px;margin:0;line-height:1.4}h4{font-size:13px;margin:0 0 4px;color:var(--ne);font-weight:600}
+main>div>p,main>div>ul,main>div>ol,.intro{max-width:72ch}
+.ab,.prot,.weitere{margin-top:52px}.prot h3{margin:22px 0 4px}.prot li{margin:6px 0}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;max-width:72ch;margin:6px 0}dt{font-weight:600}dd{margin:0}
+.vergleich{display:grid;grid-template-columns:1fr 2fr;gap:16px;max-width:860px}.vergleich>div{border:1px solid var(--li);border-radius:8px;background:var(--fl);padding:2px 16px 4px}.vergleich h3{margin:12px 0 0}.vergleich p{margin:6px 0 12px}
+.st{background:var(--fl);border:1px solid var(--li);border-radius:10px;padding:14px 18px;margin:12px 0}
+.st.ok{border-color:var(--ok)}.st.fehler{border-color:var(--fe)}.st.aus{opacity:.7}
+.st header{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center}
+em{font-style:normal;font-size:12px;font-weight:500;color:var(--ak);border:1px solid var(--ak);border-radius:4px;padding:1px 6px;margin-left:8px;white-space:nowrap}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:10px}.zwei p{margin:0 0 6px;overflow-wrap:anywhere}
+.warn{background:var(--was);color:var(--wa);border-radius:6px;padding:7px 12px;margin:10px 0 2px;font-size:15px}
+.wahl{display:flex;gap:6px}.wahl label{cursor:pointer}.wahl input{position:absolute;opacity:0}.wahl span{display:block;border:1px solid var(--li);border-radius:6px;padding:5px 12px;font-size:14px}
+.wahl input:focus-visible+span,button:focus-visible,a:focus-visible{outline:3px solid var(--ak);outline-offset:2px}
+.wahl .ok input:checked+span{background:var(--ok);color:var(--fl);border-color:var(--ok)}.wahl .fehler input:checked+span{background:var(--fe);color:var(--fl);border-color:var(--fe)}.wahl .aus input:checked+span{background:var(--ne);color:var(--fl);border-color:var(--ne)}
+.form:not([hidden]){display:grid;grid-template-columns:repeat(3,1fr);gap:10px 14px;background:var(--fes);border-radius:8px;padding:14px;margin-top:12px}
+.form label{font-size:14px;font-weight:600;display:block}.form .breit{grid-column:1/-1}.form textarea,.form input,.form select{display:block;width:100%;margin-top:3px;font:inherit;font-weight:400;color:var(--tx);background:var(--fl);border:1px solid var(--li);border-radius:6px;padding:7px 9px}
+textarea{min-height:64px;resize:vertical}
+button{font:inherit;font-size:15px;border:1px solid var(--li);background:var(--fl);color:var(--tx);border-radius:7px;padding:7px 13px;cursor:pointer}button.haupt{background:var(--ak);border-color:var(--ak);color:var(--fl);font-weight:600}
+.leiste{position:fixed;bottom:0;left:0;right:0;background:var(--fl);border-top:1px solid var(--li);padding:9px 20px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;z-index:2}
+#stand{font-variant-numeric:tabular-nums;margin-right:8px}.umg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:860px}
+.umg label{font-size:14px;font-weight:600}.umg input{display:block;width:100%;font:inherit;font-weight:400;color:var(--tx);background:var(--fl);border:1px solid var(--li);border-radius:6px;padding:7px 9px;margin-top:3px}
+body.kernnur .st[data-t]:not(.kern){display:none}
+@media(max-width:900px){.rahmen{grid-template-columns:minmax(0,1fr)}nav{position:static;height:auto;border:0;border-bottom:1px solid var(--li)}main{padding:24px 16px 190px}.zwei,.vergleich,.umg,.form:not([hidden]){grid-template-columns:minmax(0,1fr)}}
+@media print{nav,.leiste{display:none}.rahmen{display:block}main{padding:0}.st{break-inside:avoid}body{font-size:11pt;background:#fff;color:#000}.wahl input{display:none}}
+</style></head><body><div class="rahmen"><nav aria-label="Abschnitte"><a href="#PROT"><b>!</b><span>Fehler protokollieren</span><i></i></a>@@NAV@@<a href="#W"><b>+</b><span>Weitere Funde</span><i></i></a></nav><main>
+<div>@@KOPF@@<h2 style="margin-top:28px">Deine Umgebung</h2><p>Einmal ausfüllen. Es steht dann über deinem Protokoll.</p><div class="umg"><label>Gerät<input data-u="Gerät" placeholder="Pixel 9"></label><label>Android/GrapheneOS-Version<input data-u="System"></label><label>App-Version<input data-u="App" placeholder="1.11"></label></div></div>
+<div class="prot" id="PROT">@@PROT@@</div>
+@@BODY@@
+<section class="weitere" id="W"><h2>Weitere Funde</h2><p class="intro">Für alles, was zu keinem Schritt passt.</p><div id="funde"></div><button id="neu">Weiteren Fund eintragen</button></section>
+</main></div>
+<div class="leiste"><span id="stand" role="status"></span><label><input type="checkbox" id="kern"> Nur Kernpunkte</label><button id="weiter">Nächster offener Schritt</button><button id="kopie" class="haupt">Protokoll kopieren</button><button id="datei">Protokoll speichern</button><button id="sich">Stand sichern</button><button id="lad">Stand laden</button><input type="file" id="ein" accept=".json" hidden></div>
+<script>
+const K='spritpreise-pruefung-1.11',$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+let D={s:{},f:{},w:[],u:{},kern:false};try{D=Object.assign(D,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+let ohne=false;const save=()=>{try{localStorage.setItem(K,JSON.stringify(D));ohne=false}catch(e){ohne=true}zaehl()};
+const F=[['was','Was ist passiert? (Meldungen im Wortlaut)','t'],['weg','Wie kommt man dahin? (nur, wenn anders als im Schritt)','t'],['oft','Wie oft?',['','Immer','Manchmal','Nur einmal','Nicht noch einmal versucht']],['arg','Wie schlimm?',['','Schwer','Mittel','Leicht']],['foto','Bildschirmfoto (Name oder Uhrzeit)','i'],['zeit','Uhrzeit (bei Absturz)','i'],['um','Besondere Umstände','i']];
+function form(b,o){if(b.childElementCount)return;for(const[k,l,a]of F){const L=document.createElement('label');L.textContent=l;if(a==='t')L.className='breit';const e=document.createElement(a==='t'?'textarea':a==='i'?'input':'select');if(Array.isArray(a))a.forEach(x=>e.add(new Option(x||'Bitte wählen',x)));e.value=o[k]||'';e.addEventListener('input',()=>{o[k]=e.value;save()});L.append(e);b.append(L)}}
+function zeig(a){const v=D.s[a.id];a.classList.remove('ok','fehler','aus');if(v)a.classList.add(v);$$('input[type=radio]',a).forEach(r=>r.checked=r.value===v);const b=$('.form',a);b.hidden=v!=='fehler';if(v==='fehler')form(b,D.f[a.id]??={})}
+const sicht=()=>$$('.st[data-t]').filter(a=>!D.kern||a.classList.contains('kern'));
+function zaehl(){const l=sicht(),n=l.filter(a=>D.s[a.id]).length,f=$$('.st[data-t]').filter(a=>D.s[a.id]==='fehler').length+D.w.length;$('#stand').textContent=`${n} von ${l.length} erledigt, ${f} ${f===1?'Fund':'Funde'}`+(ohne?' – Achtung: Browser speichert nicht, bitte „Stand sichern“ benutzen':'');
+$$('nav i[data-n]').forEach(i=>{const x=l.filter(a=>a.parentElement.id===i.dataset.n),d=x.filter(a=>D.s[a.id]).length;i.textContent=d+'/'+x.length;i.className=x.some(a=>D.s[a.id]==='fehler')?'schlecht':d===x.length?'voll':''})}
+function funde(){const b=$('#funde');b.replaceChildren();D.w.forEach((o,i)=>{const d=document.createElement('div');d.className='st fehler';const h=document.createElement('header'),t=document.createElement('h3');t.textContent='Fund W'+(i+1);const x=document.createElement('button');x.textContent='Entfernen';x.onclick=()=>{if(confirm('Diesen Fund entfernen?')){D.w.splice(i,1);save();funde()}};h.append(t,x);const f=document.createElement('div');f.className='form';d.append(h,f);form(f,o);b.append(d)})}
+function text(){const z=['Prüfprotokoll Spritpreise 1.11','Erstellt: '+new Date().toLocaleString('de-DE')];for(const[k,v]of Object.entries(D.u))if(v)z.push(k+': '+v);const a=$$('.st[data-t]'),c=v=>a.filter(x=>D.s[x.id]===v);z.push(`Ergebnis: ${c('ok').length} OK, ${c('fehler').length} Fehler, ${c('aus').length} ausgelassen, ${a.filter(x=>!D.s[x.id]).length} offen, ${D.w.length} weitere Funde`,'');
+const ein=(t,o)=>{z.push('## '+t);for(const[k,l]of F)if(o[k])z.push('- '+l.replace(/ \(.*/,'')+' '+o[k].trim().replace(/\n/g,'\n  '));if(!F.some(([k])=>o[k]))z.push('- (keine Beschreibung)');z.push('')};
+c('fehler').forEach(x=>ein(x.id+' '+x.dataset.t,D.f[x.id]||{}));D.w.forEach((o,i)=>ein('W'+(i+1)+' Weiterer Fund',o));if(!c('fehler').length&&!D.w.length)z.push('Keine Fehler gefunden.','');
+if(c('aus').length)z.push('Ausgelassen: '+c('aus').map(x=>x.id).join(', '));const o=a.filter(x=>!D.s[x.id]);if(o.length)z.push('Offen: '+o.map(x=>x.id).join(', '));return z.join('\n')+'\n'}
+function ab(n,t,m){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:m}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+const tag=()=>{const d=new Date();return [d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-')};
+function alles(){$$('.st[data-t]').forEach(a=>{$('.form',a).replaceChildren();zeig(a)});$$('[data-u]').forEach(i=>i.value=D.u[i.dataset.u]||'');$('#kern').checked=D.kern;document.body.classList.toggle('kernnur',D.kern);funde();zaehl()}
+document.addEventListener('change',e=>{const a=e.target.closest?.('.st[data-t]');if(a&&e.target.type==='radio'){D.s[a.id]=e.target.value;save();zeig(a)}});
+document.addEventListener('click',e=>{const r=e.target;if(r.type==='radio'&&r.dataset.an==='1'){const a=r.closest('.st');delete D.s[a.id];save();zeig(a)}$$('input[type=radio]').forEach(x=>x.dataset.an=x.checked?'1':'')});
+$$('[data-u]').forEach(i=>i.addEventListener('input',()=>{D.u[i.dataset.u]=i.value;save()}));
+$('#kern').onchange=e=>{D.kern=e.target.checked;document.body.classList.toggle('kernnur',D.kern);save()};
+$('#neu').onclick=()=>{D.w.push({});save();funde();$('#funde').lastElementChild.querySelector('textarea').focus()};
+$('#weiter').onclick=()=>{const a=sicht().find(a=>!D.s[a.id]);if(a)a.scrollIntoView({block:'center'});else alert('Alle Schritte sind erledigt.')};
+$('#kopie').onclick=async e=>{const b=e.target,t=text();let ok=true;try{await navigator.clipboard.writeText(t)}catch(_){const x=document.createElement('textarea');x.value=t;document.body.append(x);x.select();ok=document.execCommand('copy');x.remove()}b.textContent=ok?'Kopiert':'Ging nicht, bitte speichern';setTimeout(()=>b.textContent='Protokoll kopieren',2500)};
+$('#datei').onclick=()=>ab(`Pruefprotokoll-Spritpreise-${tag()}.txt`,text(),'text/plain;charset=utf-8');
+$('#sich').onclick=()=>ab(`Pruefstand-Spritpreise-${tag()}.json`,JSON.stringify(D),'application/json');
+$('#lad').onclick=()=>$('#ein').click();$('#ein').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const x=JSON.parse(await f.text());if(!x.s||!Array.isArray(x.w))throw 0;if(confirm('Den jetzigen Stand durch die Datei ersetzen?')){D=Object.assign({s:{},f:{},w:[],u:{},kern:false},x);save();alles()}}catch(_){alert('Das ist kein gesicherter Prüfstand.')}};
+alles();$$('input[type=radio]').forEach(x=>x.dataset.an=x.checked?'1':'');
+</script></body></html>

@@ -1,0 +1,3 @@
+* text=auto
+# Testdateien nie umwandeln: Zeilenenden und Zeichensätze gehören zum Test
+Spritpreise-Test/** -text

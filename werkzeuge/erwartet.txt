@@ -1,0 +1,122 @@
+CSV A: neu=8 gleich=0 abweichend=[] dopplung=[] fehler=[]
+CSV A nochmal: neu=0 gleich=8 abweichend=[] dopplung=[] fehler=[]
+CSV B: neu=2 gleich=3 abweichend=[52400] dopplung=[53100] fehler=[9: Datum fehlt, ist unlesbar oder liegt in der Zukunft., 10: Kilometerstand fehlt oder ist unlesbar., 11: Bitte prüfe die getankten Liter., 12: Kilometerstand und Datum passen nicht zu den anderen Einträgen.]
+CSV B mit Dopplung: neu=3 gleich=3 abweichend=[52400] dopplung=[] fehler=[9: Datum fehlt, ist unlesbar oder liegt in der Zukunft., 10: Kilometerstand fehlt oder ist unlesbar., 11: Bitte prüfe die getankten Liter., 12: Kilometerstand und Datum passen nicht zu den anderen Einträgen.]
+CSV C: neu=3 gleich=0 abweichend=[] dopplung=[] fehler=[]
+   2026-07-18 60000 40.0 7040 null
+   2026-07-31 60580 41.2 7210 first, second
+   2026-08-14 61170 41.9 7375 null
+CSV D: neu=2 gleich=0 abweichend=[] dopplung=[] fehler=[]
+   2026-07-18 70000 40.0 7040 Tankstelle Übergröße
+   2026-08-01 70590 41.3 7269 Köln-Süd
+CSV E: null
+A total 513,48 € 4.200 km per100=7,0
+
+== Testwagen: 56 Einträge, per100=6,8 measured=6,8 counted=10 latest=7,2 alle=6,9 viele=true
+  kosten100=11,82 € schnitt=1,720 bezahlt=3.864,93 € km=33.211 liter=2285,90 missing=[] partial=[61941, 49630] vague=[] open=false usualKm=589
+    28.10.2024 40000 0,00 l null p=null null gap=false null null
+    11.11.2024 40658 47,16 l 79,77 € p=1,691 7,2/1 gap=false Meine Stamm-Shell, Oranienstr. 138 null
+    25.11.2024 41205 38,57 l null p=null 7,1/1 gap=false ARAL, Holzmarktstraße 12/14 null
+    09.12.2024 41839 46,17 l 78,18 € p=1,693 7,3/1 gap=false TotalEnergies, Prenzlauer Allee 1-4 null
+    23.12.2024 42407 41,32 l 69,73 € p=1,688 null gap=true TotalEnergies, Prenzlauer Allee 1-4 null
+    06.01.2025 43022 45,21 l 75,71 € p=1,675 7,4/1 gap=false ARAL, Holzmarktstraße 12/14 Erste Fahrt mit Winterreifen
+    20.01.2025 43670 47,43 l 78,93 € p=1,664 7,3/1 gap=false null null
+    09.06.2025 49630 32,49 l 58,29 € p=1,794 null gap=false ARAL, Holzmarktstraße 12/14 Bewusst nicht vollgetankt
+    23.06.2025 50264 51,52 l 91,70 € p=1,780 6,5/2 gap=false ARAL, Holzmarktstraße 12/14 null
+    22.12.2025 58245 48,02 l 81,07 € p=1,688 7,2/1 gap=false JET, STORKOWER STR. 126-130 Urlaubsfahrt, Autobahn
+    16.03.2026 61941 35,94 l 61,40 € p=1,708 null gap=false JET, STORKOWER STR. 126-130 null
+    30.03.2026 62554 54,46 l 92,55 € p=1,699 7,1/2 gap=false JET, STORKOWER STR. 126-130 null
+    28.09.2026 70158 37,21 l 65,83 € p=1,769 6,8/1 gap=false Meine Stamm-Shell, Oranienstr. 138 Sonderzeichen: Öl; "5W30" & 100 % geprüft
+    26.10.2026 71402 40,32 l 69,16 € p=1,715 6,8/1 gap=false null null
+    09.11.2026 72062 46,51 l 77,85 € p=1,674 7,0/1 gap=false Meine Stamm-Shell, Oranienstr. 138 null
+    23.11.2026 72608 39,55 l 66,97 € p=1,693 7,2/1 gap=false TotalEnergies, Prenzlauer Allee 1-4 null
+    07.12.2026 73211 43,36 l 74,36 € p=1,715 7,2/1 gap=false ARAL, Holzmarktstraße 12/14 null
+    Monat 2026-12 74,36 € 43,36 l 603 km 7,2
+    Monat 2026-11 144,82 € 86,06 l 1206 km 7,1
+    Monat 2026-10 146,52 € 85,37 l 1244 km 6,9
+    Monat 2026-09 129,29 € 74,32 l 1114 km 6,7
+
+== Zweitwagen: 10 Einträge, per100=5,2 measured=5,3 counted=9 latest=5,1 alle=5,3 viele=false
+  kosten100=9,71 € schnitt=1,829 bezahlt=637,20 € km=6.580 liter=386,46 missing=[] partial=[] vague=[] open=false usualKm=724
+    18.04.2026 88000 38,00 l 68,40 € p=1,800 null gap=false Autohof Musterstadt null
+    09.05.2026 88715 39,32 l 71,56 € p=1,820 5,5/1 gap=false Meine Stamm-Shell, Oranienstr. 138 null
+    06.06.2026 89446 38,62 l 70,67 € p=1,830 5,3/1 gap=false ARAL, Holzmarktstraße 12/14 null
+    04.07.2026 90169 38,13 l null p=null 5,3/1 gap=false Autohof Musterstadt null
+    01.08.2026 90915 39,00 l 70,59 € p=1,810 5,2/1 gap=false TotalEnergies, Prenzlauer Allee 1-4 null
+    29.08.2026 91693 40,55 l 75,02 € p=1,850 5,2/1 gap=false Autohof Musterstadt null
+    26.09.2026 92417 37,19 l 66,94 € p=1,800 5,1/1 gap=false TotalEnergies, Prenzlauer Allee 1-4 null
+    24.10.2026 93159 40,21 l 74,79 € p=1,860 5,4/1 gap=false Autohof Musterstadt null
+    21.11.2026 93876 39,20 l 72,91 € p=1,860 5,5/1 gap=false TotalEnergies, Prenzlauer Allee 1-4 null
+    19.12.2026 94580 36,24 l 66,32 € p=1,830 5,1/1 gap=false ARAL, Holzmarktstraße 12/14 null
+    Monat 2026-12 66,32 € 36,24 l 704 km 5,1
+    Monat 2026-11 72,91 € 39,20 l 717 km 5,5
+    Monat 2026-10 74,79 € 40,21 l 742 km 5,4
+    Monat 2026-09 66,94 € 37,19 l 724 km 5,1
+
+== Rätselauto: 10 Einträge, per100=7,1 measured=7,1 counted=7 latest=null alle=7,1 viele=false
+  kosten100=12,63 € schnitt=1,790 bezahlt=683,42 € km=5.860 liter=381,80 missing=[24.10.2026] partial=[17860] vague=[] open=true usualKm=580
+    01.08.2026 12000 40,00 l 71,60 € p=1,790 null gap=false null null
+    15.08.2026 12580 41,00 l 73,39 € p=1,790 7,1/1 gap=false null null
+    29.08.2026 13170 41,80 l 74,82 € p=1,790 7,1/1 gap=false null null
+    12.09.2026 13740 40,10 l 71,78 € p=1,790 7,0/1 gap=false null null
+    26.09.2026 14330 41,50 l 74,29 € p=1,790 7,0/1 gap=false null null
+    24.10.2026 15530 42,00 l 75,18 € p=1,790 null gap=false null null
+    07.11.2026 16110 40,80 l 73,03 € p=1,790 7,0/1 gap=false null null
+    21.11.2026 16700 41,60 l 74,46 € p=1,790 7,1/1 gap=false null null
+    05.12.2026 17280 41,00 l 73,39 € p=1,790 7,1/1 gap=false null null
+    19.12.2026 17860 12,00 l 21,48 € p=1,790 null gap=false null null
+    Monat 2026-12 94,87 € 53,00 l 1160 km 7,1
+    Monat 2026-11 147,49 € 82,40 l 1170 km 7,0
+    Monat 2026-10 75,18 € 42,00 l 1200 km null
+    Monat 2026-09 146,07 € 81,60 l 1160 km 7,0
+Rätselauto Ja: 7,1 missing=0
+
+-- Statistik Testwagen Gesamt Days(from=2024-10-28, to=2026-12-30) füllungen=55 kosten=3.864,93 € preis=1,720 verbrauch=6,9 km=33.211 liter=2.285,90 ohneBetrag=1 früh=null
+   Meine Stamm-Shell, Oranienstr. 138: 14 985,93 €
+   ARAL, Holzmarktstraße 12/14: 14 947,02 €
+   TotalEnergies, Prenzlauer Allee 1-4: 9 649,06 €
+   JET, STORKOWER STR. 126-130: 6 432,82 €
+   Autohof Musterstadt: 5 344,18 €
+   null: 7 505,92 €
+   Rekorde: 1,634 19.01.2026 | 1,806 18.08.2025 | 6,3 21.07.2025 | 666 13.10.2025
+
+-- Statistik Testwagen frei Days(from=2026-01-01, to=2026-11-30) füllungen=24 kosten=1.691,36 € preis=1,721 verbrauch=6,8 km=14.363 liter=982,90 ohneBetrag=0 früh=null
+   vorjahr Days(from=2025-01-01, to=2025-11-30): kosten=-2 preis=0 verbrauch=0 km=-1 liter=-1
+   Meine Stamm-Shell, Oranienstr. 138: 10 699,03 €
+   ARAL, Holzmarktstraße 12/14: 4 291,39 €
+   Autohof Musterstadt: 3 196,74 €
+   JET, STORKOWER STR. 126-130: 2 153,95 €
+   TotalEnergies, Prenzlauer Allee 1-4: 2 136,15 €
+   null: 3 214,10 €
+   Rekorde: 1,634 19.01.2026 | 1,795 25.05.2026 | 6,4 22.06.2026 | 666 16.03.2026
+
+-- Statistik Testwagen Q Days(from=2026-09-01, to=2026-11-30) füllungen=6 kosten=420,63 € preis=1,712 verbrauch=6,9 km=3.564 liter=245,75 ohneBetrag=0 früh=null
+   davor Days(from=2026-06-01, to=2026-08-31): kosten=-10 preis=-3 verbrauch=6 km=-13 liter=-8
+   vorjahr Days(from=2025-09-01, to=2025-11-30): kosten=-16 preis=-1 verbrauch=1 km=-16 liter=-16
+   Meine Stamm-Shell, Oranienstr. 138: 2 143,68 €
+   ARAL, Holzmarktstraße 12/14: 1 77,36 €
+   TotalEnergies, Prenzlauer Allee 1-4: 1 66,97 €
+   Autohof Musterstadt: 1 63,46 €
+   null: 1 69,16 €
+   Rekorde: 1,674 09.11.2026 | 1,769 28.09.2026 | 6,5 14.09.2026 | 660 09.11.2026
+
+-- Statistik Testwagen 2025 Days(from=2023-01-01, to=2023-12-31) füllungen=0 kosten=0,00 € preis=null verbrauch=null km=0 liter=0,00 ohneBetrag=0 früh=null
+   vorjahr Days(from=2022-01-01, to=2022-12-31): kosten=null preis=null verbrauch=null km=null liter=null
+   Rekorde: null | null | null | null
+
+-- Statistik Alle Gesamt Days(from=2024-10-28, to=2026-12-30) füllungen=75 kosten=5.185,55 € preis=1,742 verbrauch=6,7 km=45.651 liter=3.054,16 ohneBetrag=2 früh=null
+   ARAL, Holzmarktstraße 12/14: 16 1.084,01 €
+   Meine Stamm-Shell, Oranienstr. 138: 15 1.057,49 €
+   TotalEnergies, Prenzlauer Allee 1-4: 12 859,50 €
+   Autohof Musterstadt: 9 562,39 €
+   JET, STORKOWER STR. 126-130: 6 432,82 €
+   null: 17 1.189,34 €
+   Rekorde: 1,634 19.01.2026 | 1,860 24.10.2026 | 5,1 26.09.2026 | 778 29.08.2026
+
+letzter 73211 07.12.2026
+  +600 42.0 7308: problem=null doubt=null
+  +10 48.0 8352: problem=null doubt=Das ergibt 480,0 l/100 km. So viel kannst du seit der letzten Tankfüllung kaum verbraucht haben. Bitte prüfe Kilometerstand und Liter.
+  +5 60.0 10440: problem=null doubt=Das ergibt 1200,0 l/100 km. So viel kannst du seit der letzten Tankfüllung kaum verbraucht haben. Bitte prüfe Kilometerstand und Liter.
+  +1800 10.0 1740: problem=null doubt=10,00 l auf 1.800 km ist selbst für eine Teiltankung zu wenig. Fehlt davor eine Tankfüllung, schalte das unten ein. Stimmt alles, speichere trotzdem.
+  +2000 5.0 870: problem=null doubt=5,00 l auf 2.000 km ist selbst für eine Teiltankung zu wenig. Fehlt davor eine Tankfüllung, schalte das unten ein. Stimmt alles, speichere trotzdem.
+  +600 42.0 730: problem=null doubt=Das ergibt 0,174 € pro Liter. Bitte prüfe Liter und bezahlten Betrag.

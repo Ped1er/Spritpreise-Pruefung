@@ -1,0 +1,10 @@
+# nur lokal
+CLAUDE.md
+*.apk
+# eigene Ergebnisse, können private Angaben enthalten
+Pruefprotokoll-*
+Pruefstand-*
+Bildschirmfotos/
+*.jks
+keystore.properties
+__pycache__/
