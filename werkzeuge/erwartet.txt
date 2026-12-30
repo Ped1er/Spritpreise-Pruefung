@@ -1,4 +1,5 @@
 CSV A: neu=8 gleich=0 abweichend=[] dopplung=[] fehler=[]
+CSV G: neu=1 gleich=0 abweichend=[] dopplung=[] fehler=[3: Ein Anführungszeichen ist nicht richtig geschlossen.]
 CSV A nochmal: neu=0 gleich=8 abweichend=[] dopplung=[] fehler=[]
 CSV B: neu=2 gleich=3 abweichend=[52400] dopplung=[53100] fehler=[9: Datum fehlt, ist unlesbar oder liegt in der Zukunft., 10: Kilometerstand fehlt oder ist unlesbar., 11: Bitte prüfe die getankten Liter., 12: Kilometerstand und Datum passen nicht zu den anderen Einträgen.]
 CSV B mit Dopplung: neu=3 gleich=3 abweichend=[52400] dopplung=[] fehler=[9: Datum fehlt, ist unlesbar oder liegt in der Zukunft., 10: Kilometerstand fehlt oder ist unlesbar., 11: Bitte prüfe die getankten Liter., 12: Kilometerstand und Datum passen nicht zu den anderen Einträgen.]

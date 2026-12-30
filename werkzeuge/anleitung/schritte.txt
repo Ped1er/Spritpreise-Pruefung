@@ -106,6 +106,9 @@
 ## Marken
 - Im Blatt „Filter“ zwei Marken wählen, ansehen, dann „Alle zeigen“.
 = Nur diese Marken in Liste und Karte, der Knopf „Filter“ ist hervorgehoben. Danach wieder alle.
+## Alles ausgeblendet
+- Über den Stift einen neuen Ort in einer ländlichen Gegend hinzufügen und den Umkreis so klein stellen, dass nur ein bis drei Tankstellen übrig sind. Alle über Details → ⋮ → „Ausblenden“ ausblenden. Danach unter Einstellungen → „Anzeige und Sprache“ wieder anzeigen und zu Berlin Mitte zurückwechseln.
+= „Alle Tankstellen im Umkreis sind ausgeblendet. …“ mit dem Weg zurück. Danach stehen sie wieder da.
 ## Filter ohne Treffer
 - Umkreis 5 km, eine seltene Marke wählen und dann zu München wechseln.
 = Sinnvolle Meldung wie „Kein Treffer mit diesen Filtern.“, keine leere Fläche. Danach „Alle zeigen“.
@@ -118,6 +121,10 @@
 ## Zeile in der Liste
 - Eine Zeile antippen, dann „Details“; zurück; danach das Route-Symbol rechts antippen.
 = Erst wird die Zeile ausgewählt und zeigt „Details“, der Knopf öffnet die Seite. Das Route-Symbol öffnet eine Karten-App. Ist keine installiert, öffnet sich OpenStreetMap im Browser.
+## Auswahl und Kartenquellen
+- Eine Zeile antippen und die Zusatzangaben lesen. Danach eine leere Stelle der Karte antippen, dann das Info-Symbol auf der Karte.
+- Unter „Anzeige und Sprache“ die Karte ausschalten, eine Zeile zweimal antippen, Karte wieder einschalten.
+= Ausgewählt zeigt die Zeile auch die anderen Kraftstoffpreise und die Ersparnis. Die leere Stelle hebt die Auswahl auf, das Info-Symbol nennt die Quellen der Karte. Ohne Karte klappt der zweite Tipp die Zeile zu.
 ## Aktualisieren und Limit [kern]
 - Preise laden lassen, bis die neue Uhrzeit dasteht. Dann sofort noch einmal „Preise aktualisieren“ antippen.
 = Eine Karte mit Sekunden-Countdown erscheint, keine Fehlermeldung. Nach Ablauf lädt die App von selbst.
@@ -125,6 +132,12 @@
 - Solange die Wartekarte steht: „Trotzdem laden“ antippen, den Text lesen und „Warten“ wählen. Einmal darfst du es auch bestätigen.
 = Der Hinweis erklärt die Folgen verständlich. „Warten“ ändert nichts, Bestätigen lädt sofort.
 ! Später mit deinem eigenen Key bitte nicht ausprobieren: Tankerkönig kann Keys sperren.
+## Wartekarte schließen
+- Zweimal kurz hintereinander aktualisieren und die Wartekarte mit dem X schließen.
+= Die Karte ist weg, die Statuszeile zählt weiter. Geladen wird nach Ablauf trotzdem.
+## Abkürzungen im Reiter „Orte“
+- Sortierung „Preis inkl. Anfahrt“ wählen und die Zeile „Anfahrt ab: …“ über der Liste antippen. Danach Stift neben den Reitern → „München“ antippen. Zuletzt über den Stift „Leipzig“ hinzufügen, dann noch einmal suchen und denselben Treffer antippen. Leipzig danach wieder löschen.
+= Die Zeile öffnet „Startpunkt wählen“. Der Ort im Blatt wird direkt angezeigt. Leipzig steht nur einmal da.
 ## Orte verwalten
 - Stift neben den Ortsreitern antippen. Über ⋮ neben München: „Umbenennen“ in „Süden“, „Nach oben“, „Nach unten“. Über ⋮ neben Hamburg: „Entfernen“, erst „Abbrechen“, dann bestätigen.
 = Name und Reihenfolge stimmen auch in den Reitern. Hamburg ist weg, die Favoriten bleiben.
@@ -134,8 +147,11 @@
 ## Mein Standort: ablehnen
 - Stift → „Meinen Standort verwenden“ → Berechtigung ablehnen.
 = Hinweis, dass die Suche auch ohne Berechtigung geht. Kein Absturz.
+## Startpunkt ohne Berechtigung
+- „Filter“ → „Preis inkl. Anfahrt“ antippen → „Startpunkt der Anfahrt“ → „Meinen Standort verwenden“ → wieder ablehnen.
+= Der Hinweis nennt die Suche nach einer Adresse als Ausweg.
 ## Mein Standort: erlauben [kern]
-- Noch einmal antippen und den ungefähren Standort erlauben. (Fragt Android nicht mehr: Android-Einstellungen → Apps → Spritpreise → Berechtigungen.)
+- Stift → „Meinen Standort verwenden“ und den ungefähren Standort erlauben. Nach zweimaligem Ablehnen fragt Android meist nicht mehr: Dann zuerst Android-Einstellungen → Apps → Spritpreise → Berechtigungen → Standort erlauben und noch einmal antippen.
 = Neuer Reiter „Mein Standort“ mit Tankstellen aus deiner Umgebung. Das kann eine halbe Minute dauern. Findet das Handy drinnen keinen Standort, am Fenster oder draußen wiederholen.
 ## Eigener Standort als Startpunkt
 - „Filter“ → „Preis inkl. Anfahrt“ → „Startpunkt der Anfahrt“ → „Meinen Standort verwenden“.
@@ -172,11 +188,15 @@
 - „Bearbeiten“: am Montag die Pause mit dem Papierkorb entfernen, Dienstag auf „24 Std.“, Mittwoch auf 18:00 bis 02:00 stellen, „Speichern“ und ansehen.
 - Noch einmal „Bearbeiten“, Mittwoch antippen, „Für alle Tage übernehmen“, „Speichern“.
 = Zuerst stehen die drei Tage so da, wie du sie eingestellt hast. Danach gilt 18:00 bis 02:00 für alle Tage samt Feiertag. Die Zeit nach Mitternacht zählt zum Vortag.
+## Status und Hinweise bei Zeiten
+- Bei einer anderen Tankstelle (nicht ARAL Holzmarktstraße) „Bearbeiten“: den heutigen Wochentag auf „Zu“, den morgigen auf „Zeiten“ 07:00 bis 20:00, „Speichern“. Details und Liste ansehen, danach „Zurücksetzen“.
+= Details und Liste zeigen „Geschlossen“ und dass sie morgen um 07:00 öffnet. Beim Bearbeiten steht nur dann ein Hinweis auf eine Vorlage 06:00–22:00, wenn der Betreiber keine Zeiten angibt.
+! Ist heute oder morgen ein bundesweiter Feiertag, z. B. der 1. Januar, gilt dafür die Zeile „Feiertag“.
 ## Zeiten verwerfen
-- Noch einmal „Bearbeiten“, etwas ändern und mit der Zurück-Geste verlassen.
+- Wieder ARAL Holzmarktstraße öffnen, „Bearbeiten“, etwas ändern und mit der Zurück-Geste verlassen.
 = Rückfrage „Geänderte Zeiten speichern?“. „Verwerfen“ lässt die alten Zeiten stehen.
 ## Zeiten zurücksetzen
-- „Zurücksetzen“, dann „Rückgängig“, dann noch einmal „Zurücksetzen“.
+- Weiter bei ARAL Holzmarktstraße: „Zurücksetzen“, dann „Rückgängig“, dann noch einmal „Zurücksetzen“.
 = „Eigene Zeiten entfernt“. Rückgängig holt sie zurück, danach gelten wieder die Zeiten des Betreibers.
 ## Eigene Zeiten aus der Sicherung
 - Favorit JET, Storkower Str. öffnen.
@@ -223,6 +243,9 @@
 ## Kraftstoff nur vorübergehend
 - Über der Liste Diesel wählen, App aus der Übersicht wischen und neu öffnen.
 = Es gilt wieder der Kraftstoff des gewählten Fahrzeugs.
+## Nach langer Pause
+- „Automatisch aktualisieren“ ausschalten, über der Liste Diesel wählen und die App über eine Stunde verlassen, ohne sie zu beenden. Dann die Liste ansehen, ohne eine Tankstelle zu öffnen. Danach wieder einschalten.
+= Der Kraftstoff steht wieder auf dem deines Fahrzeugs. Hinter „Stand …“ steht „veraltet“.
 
 # F Tankbuch ansehen
 > 2-Testsicherung-mit-Fotos.zip, Fahrzeug „Testwagen“. Hier zählt, dass die Zahlen genau stimmen.
@@ -244,12 +267,21 @@
 ## Kassenbon ansehen
 - Eintrag vom 07.12.2026 öffnen, Kassenbon antippen, mit zwei Fingern zoomen und verschieben, schließen.
 = Lesbarer Muster-Kassenbon, Datum und Betrag passen zum Eintrag.
+## Fahrzeug aus dem Tankbuch öffnen
+- Im Tankbuch oben den Stift antippen, das Blatt ansehen, zu den Tankfüllungen rollen und dort „Tankfüllung eintragen“ antippen. Danach abbrechen.
+= Das Blatt des Testwagens öffnet sich, mit den letzten drei Einträgen. Der Knopf öffnet das Eintragefenster.
 ## Zweitwagen
 - Über das Auto-Symbol „Zweitwagen“ wählen.
 = Oben 5,2 l/100 km (von Hand eingestellt), Kachel 5,3 (Alle Tankfüllungen, berechnet), Zuletzt 5,1. Bezahlt 637,20 €, 6.580 km, Durchschnitt 1,829 €/l. Der Juli hat im Diagramm keinen Betrag, weil beim Eintrag vom 04.07.2026 keiner steht.
 ## Rätselauto: Rückfrage [kern]
 - „Rätselauto“ wählen, die Frage lesen und „Ja, vergessen“ antippen.
 = Vorher „Fehlt vor dem 24.10.2026 eine Tankfüllung?“ (1.200 km). Danach verschwindet die Frage, der Verbrauch bleibt 7,1, beim Eintrag steht „davor eine vergessen“.
+## Vergessene Füllung nachtragen
+- Direkt danach beim Rätselauto „Tankfüllung eintragen“: 14930 km, Datum 10.10.2026, 42 l, 75 €, speichern.
+= Beim 24.10.2026 verschwindet „davor eine vergessen“. Beide Einträge zeigen 7,0 l/100 km.
+## Hinweis in der Liste
+- 2-Testsicherung-mit-Fotos.zip neu einlesen, „Rätselauto“ wählen, nicht antworten, sondern zur Liste „Tankfüllungen“ rollen und den Eintrag vom 24.10.2026 ansehen.
+= Beim Eintrag steht „fehlt davor eine?“.
 ## Rätselauto: andere Antwort
 - 2-Testsicherung-mit-Fotos.zip neu einlesen, „Rätselauto“ wählen, „Nein, alles da“.
 = Die Frage verschwindet, der Verbrauch sinkt auf 6,2, der Eintrag vom 24.10.2026 zeigt 3,5 l/100 km.
@@ -277,6 +309,14 @@
 ## Unmögliche Werte
 - Kilometerstand 73211 mit Liter 40 und Bezahlt 70 speichern. Danach Kilometerstand 73000 versuchen.
 = „Zu diesem Kilometerstand gibt es schon einen Eintrag.“ und „Kilometerstand und Datum passen nicht zu den anderen Einträgen.“ Nichts wird gespeichert.
+## Unvollständige und ungültige Eingaben
+- Kilometerstand 73900 eintragen und nur Liter 40 dazu, speichern. Dann Bezahlt auf 0 setzen und speichern, danach leeren, beim Preis pro Liter 0 eintragen und speichern. Zuletzt Preis leeren, Liter 0 und Bezahlt 70, speichern. Danach „Abbrechen“.
+= Jedes Mal ein passender Hinweis (zwei von drei Angaben, bezahlter Betrag, Preis pro Liter, getankte Liter). Nichts wird gespeichert.
+## Eintrag ohne Betrag
+- Den Eintrag vom 25.11.2024 öffnen, Liter leeren, speichern, Hinweis lesen, abbrechen.
+- Den Eintrag vom 25.11.2024 (38,57 l) öffnen, nur eine Notiz ergänzen, speichern. Danach Bezahlt 65,00 nachtragen.
+= Ohne Liter kommt „Bitte trage die getankten Liter ein, oder …“, nichts wird geändert.
+= Beides lässt sich speichern. In der Statistik „Gesamt“ entfällt danach der Hinweis auf eine Füllung ohne Betrag.
 ## Auffälliger Verbrauch
 - 73221 km, 48 l, 83,52 € speichern. Hinweis lesen, dann „Abbrechen“.
 = „Das ergibt 480,0 l/100 km. …“, der Knopf heißt nun „Trotzdem speichern“.
@@ -294,10 +334,17 @@
 = Er steht unter Dezember 2026 mit dem 15.12. Tage in der Zukunft lassen sich nicht wählen.
 ## Tankstelle wählen
 - Diesen Eintrag öffnen → „Tankstelle wählen“: erst einen Vorschlag nehmen, dann ändern und einen eigenen Namen „Musterhof“ eintippen und verwenden. Speichern.
+- Danach eine Tankstelle, an der noch nie getankt wurde, als Favorit markieren. Den Eintrag wieder öffnen, auf „Musterhof“ tippen, „Shell“ ins Suchfeld tippen, dann leeren. Beide Fenster mit „Abbrechen“ schließen.
 = Unter „Schon eingetragen“ stehen die Tankstellen aus dem Tankbuch, auch deine Favoriten, dazu Autohof Musterstadt. „Musterhof“ steht danach beim Eintrag.
+= Die neue Tankstelle steht unter „Favoriten“. Das Suchfeld zeigt nur passende Tankstellen.
+## Tankstelle entfernen
+- Im selben Eintrag die Tankstelle mit dem X entfernen, speichern, wieder öffnen.
+= Der Eintrag hat keine Tankstelle mehr, alle anderen Angaben sind geblieben.
 ## Kassenbon aus Dateien [kern]
 - Eintrag öffnen → „Kassenbon hinzufügen“ → „Aus Dateien“ → Kassenbons/Kassenbon-Foto.jpg. Vorschau antippen, schließen, „Speichern“, Eintrag wieder öffnen.
+- Vorschau noch einmal öffnen, doppelt tippen, verschieben, wieder doppelt tippen.
 = Das Foto steht aufrecht, ist gut lesbar und nach dem Speichern noch da.
+= Der erste Doppeltipp vergrößert, der zweite verkleinert wieder.
 ## Andere Dateiarten
 - Kassenbon entfernen und nacheinander Kassenbon.pdf, Kassenbon-durchsichtig.png und kein-Bild.jpg versuchen.
 = PDF und PNG klappen, das PNG hat einen weißen Hintergrund. Bei kein-Bild.jpg: „Das Foto ließ sich nicht übernehmen. …“
@@ -319,9 +366,21 @@
 ## Fahrzeug anlegen [kern]
 - „Fahrzeug hinzufügen“, Name „Neuling“, Diesel, 60 Liter, Verbrauch „Von Hand“ 6,0, „Fertig“.
 = Steht in der Liste mit „Diesel · 60 Liter · 6,0 l/100 km“ und ist beim Auto-Symbol wählbar.
+## Fahrzeug wählen und Sonderfälle
+- Die Zeile „Neuling“ antippen. Dann über den Stift den Namen leeren und wieder „Neuling“ eintragen, den Verbrauch auf „Berechnet“ und zurück auf „Von Hand“ stellen. Zuletzt „Testwagen“ antippen.
+= Ein Tipp auf die Zeile wählt das Fahrzeug. Ein leerer Name wird rot und nicht übernommen. Bei „Berechnet“ steht, welcher Wert bis zur ersten Berechnung gilt.
 ## Erster Eintrag
 - Im Tankbuch „Neuling“ wählen, „Tankfüllung eintragen“, nur Kilometerstand 1000 speichern.
 = Der Text erklärt den Startpunkt. Der Kilometerstand allein genügt, der Eintrag heißt „Startpunkt“.
+## Eintrag vor dem Startpunkt
+- Beim Startpunkt von „Neuling“ das Datum auf 01.10.2026 ändern. Dann eine neue Füllung mit 900 km, 15.09.2026, 40 l und 70 € speichern, Hinweis lesen, abbrechen.
+= „Trage zuerst beim bisherigen Startpunkt (1.000 km) die getankten Liter nach.“
+## Lange Strecke in der Statistik
+- Bei „Neuling“ 2000 km, 60 l, 105 € mit Datum 20.12.2026 eintragen. Tankbuch → „Statistik“ → „Neuling“ → „Von – bis“ 15.12.2026 bis 30.12.2026.
+= Bei der gefahrenen Strecke steht „Enthält 1.000 km, die seit 01.10.2026 gefahren wurden.“
+## Balken je Jahr
+- Beim Startpunkt von „Neuling“ das Datum auf 01.01.2021 stellen, dann Statistik → „Neuling“ → „Gesamt“.
+= Die Balken stehen für Jahre, beginnend mit 2021.
 ## Von Hand und berechnet
 - Beim Testwagen über den Stift von „Berechnet“ auf „Von Hand“ und wieder zurück stellen.
 = Von Hand lässt sich ein Wert einstellen, „Berechnet“ zeigt wieder 6,8 mit Anzahl der Tankfüllungen.
@@ -334,9 +393,15 @@
 ## Fahrzeuge ausschalten
 - „Fahrzeuge verwenden“ aus- und wieder einschalten.
 = Aus: Reiter „Tankbuch“, Auto-Symbol und „Hier getankt“ verschwinden, dafür „Meine Werte“ mit Kraftstoff, Tankmenge und Verbrauch. Ein: alles wieder da, kein Eintrag verloren.
+## Meine Werte
+- „Fahrzeuge verwenden“ ausschalten. Unter „Meine Werte“ Kraftstoff, „Übliche Tankmenge“ und „Verbrauch“ ändern. Dann Details einer Tankstelle und die Sortierung „Preis inkl. Anfahrt“ ansehen. Danach wieder einschalten.
+= Vergleich und Anfahrt rechnen mit den neuen Werten („bei … l“). Die App startet mit dem gewählten Kraftstoff. Nach dem Einschalten gelten wieder die Werte des Fahrzeugs.
 ## Tankbuch ausschalten
-- Schalter „Tankbuch“ ausschalten, ein Fahrzeug über den Stift öffnen, danach wieder einschalten.
+- Schalter „Tankbuch“ ausschalten, „Testwagen“ über den Stift öffnen, danach wieder einschalten.
 = Der Reiter verschwindet, die Tankfüllungen stehen solange beim Fahrzeug. Nach dem Einschalten ist der Reiter mit allen Einträgen zurück.
+## Erstes und letztes Fahrzeug
+- 4-Kleine-Sicherung.json einlesen und „Fahrzeuge verwenden“ einschalten. Das Tankbuch ansehen, „Tankfüllung eintragen“ → „Tankstelle wählen“, beides verlassen. Danach das Fahrzeug löschen. Zuletzt 2-Testsicherung-mit-Fotos.zip wieder einlesen.
+= Es entsteht „Mein Fahrzeug“ mit Diesel, 60 Liter und 5,0 l/100 km. Das leere Tankbuch erklärt sich und bietet nur den Import an. Bei der Tankstelle steht „Noch keine Vorschläge. …“. Nach dem Löschen ist „Fahrzeuge verwenden“ von selbst aus.
 
 # I Statistik
 > 2-Testsicherung-mit-Fotos.zip neu einlesen, bevor CSV-Fahrzeuge angelegt sind. Tankbuch → „Statistik“, „Testwagen“ wählen.
@@ -364,6 +429,12 @@
 ## Diagramme antippen
 - In jedem Diagramm mehrere Punkte und Balken antippen, dann mit den Pfeilen zum vorigen und nächsten Wert, mit X schließen.
 = Es erscheint der genaue Wert mit Datum oder Monat. Nichts ist abgeschnitten.
+## Diagramme genauer
+- Testwagen, „Gesamt“: den Finger über das Liniendiagramm ziehen und die Füllung darunter antippen. Im Verbrauchsdiagramm den 23.06.2025 und im Kostendiagramm das 4. Quartal 2024 suchen, notfalls mit den Pfeilen.
+= Die Werte folgen dem Finger, der Tipp darunter öffnet den Eintrag. Am 23.06.2025 steht „aus 2 Tankfüllungen zusammen“, im 4. Quartal 2024 „1 ohne Betrag“.
+## Lange und kurze Zeiträume
+- „Von – bis“ einmal nur zwei Wochen und einmal 28.10.2024 bis heute wählen. Unter „Von“ ein späteres Datum als „Bis“ versuchen.
+= Die Beschriftung passt zum Zeitraum (Wochen, Monate oder Quartale) und überlappt nicht. Ein verdrehter Zeitraum führt nicht zu einer kaputten Anzeige.
 ## Alle Fahrzeuge
 - „Alle“ und „Gesamt“ wählen.
 = 75 Tankfüllungen, 5.185,55 €, 45.651 km, 3.054,16 l. Preis und Verbrauch haben je Fahrzeug ein eigenes Diagramm, für sie gibt es keinen Vergleich mit davor.
@@ -391,33 +462,53 @@
 ## Falsche und zu große Datei
 - E-Falsche-Spalten.csv, dann F-Zu-gross.csv wählen.
 = „Die Datei braucht die Spalten Datum, Kilometerstand und Liter. …“ und „Die Datei ist zu groß für ein Tankbuch.“ Nichts ändert sich.
+## Kaputtes Anführungszeichen
+- Neues Fahrzeug anlegen, im Tankbuch wählen, G-Kaputtes-Anfuehrungszeichen.csv wählen.
+= Neu 1, fehlerhaft 1: „Zeile 3: Ein Anführungszeichen ist nicht richtig geschlossen.“
 ## Hin und zurück
 - Die exportierte Datei vom Testwagen in ein weiteres neues Fahrzeug importieren.
 = Neu 56, danach dieselben Kacheln wie beim Testwagen (3.864,93 €, 33.211 km). Kassenbons sind in CSV-Dateien nicht enthalten und fehlen hier zu Recht.
+## Lange Fehlerliste
+- Die exportierte Datei vom Testwagen beim „Rätselauto“ importieren, die Liste lesen, mit „Fertig“ schließen.
+= Neu 0, fehlerhaft 56. 20 Zeilen sind aufgelistet, darunter „… und 36 weitere“. Nichts ändert sich.
+## Statistik mit vielen Tankstellen
+- Statistik → „Alle“ → „Gesamt“ → „Nach Tankstelle“: auf „Alle … anzeigen“ tippen, dann eine Tankstelle mit vielen Füllungen antippen.
+= Weitere Tankstellen erscheinen. Lange Listen lassen sich mit „… weitere anzeigen“ verlängern.
 
 # K Einstellungen
 > 2-Testsicherung-mit-Fotos.zip neu einlesen.
 ## Automatisch aktualisieren
 - „Preise und Abfragen“ → „Automatisch aktualisieren“ ausschalten. App ganz schließen, nach mehr als fünf Minuten öffnen. Danach wieder einschalten.
 = Es lädt nichts von selbst, stattdessen der Hinweis „Tippe auf Aktualisieren …“ oder die alten Preise mit altem Stand.
+## Neuer Ort ohne Automatik
+- „Automatisch aktualisieren“ aus lassen oder ausschalten und einen neuen Ort hinzufügen. Danach wieder einschalten.
+= Ein neuer Ort lädt trotzdem einmal von selbst, so steht es im Text der Einstellung.
 ## Strenges Abfragelimit
 - Einschalten, dann zwei Orte schnell nacheinander öffnen, deren Preise älter sind. Danach ausschalten.
 = Der zweite muss bis zu einer Minute warten, „Trotzdem laden“ fehlt.
 ## Ruhezeit und Alarme
 - „Preisalarme“ → Ruhezeit einschalten, Beginn und Ende ändern.
 = Uhrzeiten bleiben gespeichert. Der Text darüber, wo man Alarme anlegt, ist verständlich.
+## Verweise in den Einstellungen
+- Unter „Preisalarme“ auf „Preise im Hintergrund abfragen“ tippen. Unter „Preise und Abfragen“ den API-Key antippen, dort „Kostenlosen Key beantragen“ öffnen und zurückkehren, ohne etwas einzugeben.
+= Der Verweis führt zu „Preise und Abfragen“. Der Link öffnet die Seite von Tankerkönig im Browser, der bisherige Key bleibt.
 ## Akku-Hinweis
 - „Alarme kommen zu spät?“ lesen und, falls angeboten, antippen.
 = Öffnet die passenden Android-Einstellungen oder der Hinweis fehlt, weil schon alles stimmt.
 ## Sprache [kern]
 - „Anzeige und Sprache“ → „English“, alle Reiter ansehen, dann zurück auf „Deutsch“.
 = Alles auf Englisch, nichts abgeschnitten oder gemischt (Angaben der Betreiber bleiben deutsch). Deine Eingaben und Daten bleiben.
+## Sprache über Android
+- Sprache in der App auf „System“ stellen. Dann in den Android-Einstellungen unter Apps → Spritpreise → Sprache Englisch und wieder Deutsch wählen.
+= Die Sprache aus Android gilt auch in der App und steht dort in der Einstellung.
 ## Design
 - Hell, Dunkel und System wählen, dabei auch Karte und Statistik ansehen.
 = Wechsel sofort, alles gut lesbar, auch die Karte passt sich an.
 ## Start-Tab
 - Start-Tab auf „Tankbuch“ stellen, App ganz schließen und öffnen.
+- Danach dasselbe mit „Favoriten“. Zuletzt „Tankbuch“ als Start-Tab wählen, das Tankbuch ausschalten, App beenden und öffnen. Alles zurückstellen.
 = Die App startet im Tankbuch. Danach zurückstellen.
+= Mit „Favoriten“ startet sie dort, bei ausgeschaltetem Tankbuch mit „Orte“.
 ## Karte ausschalten
 - „Karte anzeigen“ aus- und einschalten.
 = Ohne Karte nur die Liste, sonst funktioniert alles.
@@ -427,9 +518,16 @@
 ## Schließt bald
 - Den Hinweis „Schließt bald“ auf eine andere Dauer stellen. Dann bei einer Tankstelle die Öffnungszeit von heute so ändern, dass sie innerhalb dieser Dauer schließt.
 = „Schließt in … min“ erscheint auffällig.
+! An einem bundesweiten Feiertag die Zeile „Feiertag“ ändern statt den Wochentag.
+## Schließt bald ausschalten
+- Dieselbe Dauer auf „Aus“ stellen und die Tankstelle noch einmal ansehen. Danach zurückstellen.
+= Der auffällige Hinweis fehlt, die Schließzeit steht weiter da.
 ## Ausgeblendete Tankstellen
 - Unter „Ausgeblendete Tankstellen“ die ARAL Prinzenstraße wieder anzeigen.
 = Sie erscheint wieder in Berlin Mitte.
+## Keine ausgeblendeten Tankstellen
+- Wieder alle anzeigen, bis die Liste leer ist.
+= Es steht da, dass keine ausgeblendet ist und wie das Ausblenden geht.
 ## Hintergrund der Widgets
 - „Widgets und Shortcuts“: Voll, Getönt, Transparent durchschalten.
 = Auswahl bleibt gespeichert. Die Wirkung prüfst du in Abschnitt O.
@@ -440,7 +538,9 @@
 # L Sichern und Verschlüsseln
 > 2-Testsicherung-mit-Fotos.zip neu einlesen. Lege in Download/Spritpreise-Test einen leeren Ordner „Meine-Sicherungen“ an (geht auch direkt in der Ordnerauswahl).
 ## Von Hand, unverschlüsselt [kern]
+- Vorher im Fenster „Sicherung speichern“ den Schalter „Verschlüsselung“ antippen und das Passwortfenster abbrechen.
 - „Sicherung speichern“ einmal mit und einmal ohne „Mit Fotos“, beide ohne Verschlüsselung. Danach etwas ändern (z. B. einen Ort löschen) und die Datei mit Fotos einlesen.
+= Ohne festgelegtes Passwort bleibt der Schalter „Verschlüsselung“ aus.
 = „Sicherung gespeichert“. Nach dem Einlesen ist alles samt Kassenbons wie vorher. Die Datei ohne Fotos ist deutlich kleiner.
 ## Passwort festlegen [kern]
 - „Automatische Sicherungen verschlüsseln“ antippen. Erst „kurz“ versuchen, dann zwei verschiedene Passwörter, dann „Passwort vorschlagen“ und „Kopieren“ ausprobieren. Zuletzt Mein-Testpasswort-1 zweimal eingeben.
@@ -451,13 +551,18 @@
 ## Passwort prüfen
 - „Passwort prüfen“: erst falsch, dann richtig.
 = „Das Passwort stimmt nicht.“ und „Das Passwort stimmt.“
+## Auswahl abbrechen
+- „Sicherung speichern“, „Sicherung einlesen“ und „Automatisch sichern“ antippen und jeweils in der Dateiauswahl zurückgehen.
+= Nichts wird gespeichert, nichts geändert, keine Fehlermeldung. „Automatisch sichern“ bleibt aus.
 ## Automatische Sicherung einschalten [kern]
 - „Automatisch sichern“ einschalten und den Ordner „Meine-Sicherungen“ wählen.
 = Android verlangt eine Bestätigung für den Ordner. Danach „Zuletzt gesichert: …“ mit aktueller Uhrzeit, im Ordner liegt eine Datei „Spritpreise-Auto-…“ und der Unterordner „Spritpreise-Belege“.
 ! Den Ordner „Download“ selbst erlaubt Android nicht, Unterordner schon.
 ## Häufigkeit
 - „Bei Änderung“, „Täglich“, „Wöchentlich“ und „Monatlich“ antippen und jeweils den Text lesen. Am Ende „Bei Änderung“ lassen.
+- Den Vorschlag „Empfohlen für „Bei Änderung“: 30“ antippen.
 = Die Auswahl bleibt gespeichert, der Text passt dazu. Bei kleiner Anzahl erscheint „Empfohlen für „Bei Änderung“: 30“.
+= Danach steht unter „Aufbewahren“ 30.
 ## Bei Änderung [kern]
 - Mehrere Dinge kurz nacheinander ändern (Notiz, Favorit, Tankfüllung), App verlassen und einige Minuten warten.
 = Genau eine neue Sicherung für alle Änderungen zusammen. Android kann sie etwas verzögern.
@@ -476,6 +581,9 @@
 ## Verschlüsselung ausschalten
 - Schalter aus, Rückfrage lesen, ausschalten, etwas ändern, „Jetzt sichern“, Liste ansehen.
 = Neue Stände ohne „Verschlüsselt“, ältere bleiben verschlüsselt.
+## Verschlüsselung wieder einschalten
+- Schalter wieder ein, kurz warten, Liste der Stände ansehen. Danach für die nächsten Schritte eingeschaltet lassen.
+= Keine neue Passwortfrage. Alle eigenen Stände tragen wieder „Verschlüsselt“.
 ## Fremder Ordner [kern]
 - „Ordner“ antippen und „Fremder-Sicherungsordner“ wählen. „Sicherung aus dem Ordner einlesen“, Stand vom 18.10.2026, „Ersetzen“, Passwort Testpasswort-2026.
 = Drei Stände heißen „Anderes Gerät oder frühere Installation“, dazu kommt ein neuer von dir. Nach dem Einlesen: nur Testwagen, Bezahlt 3.099,16 €, 26.664 km.
@@ -500,6 +608,10 @@
 - Einstellungen → „Preise und Abfragen“ → API-Key, eigenen Key einfügen und prüfen.
 = „Key gespeichert“, angezeigt werden nur die letzten Zeichen. „Demo-Preise“ verschwindet, sobald neu geladen ist.
 ! Die Testsicherung enthält zwei Alarme für Berlin (E10 ab 1,659 €). Eine Meldung dafür ist echt und kein Fehler.
+## Abgelehnter Key
+- Flugmodus ein und WLAN aus. Unter API-Key 12345678-1234-1234-1234-123456789abc eintragen. Verbindung wieder einschalten, eine Tankstelle in den Favoriten öffnen und dort oben den runden Pfeil antippen (bei einer Wartekarte den Ablauf abwarten). Danach über „Key ändern“ deinen eigenen Key wieder eintragen.
+= Ohne Internet übernimmt die App den Key ungeprüft. Danach meldet sie, dass er nicht akzeptiert wurde, und „Key ändern“ führt direkt zur Eingabe.
+! Orte lassen sich auch mit falschem Key laden, Tankerkönig prüft ihn dort nicht.
 ## Preise vergleichen [kern]
 - Eine Tankstelle in deiner Nähe öffnen und mit einer anderen Spritpreis-Quelle vergleichen.
 = Preise stimmen bis auf wenige Minuten Zeitunterschied überein.
@@ -512,6 +624,9 @@
 ## Alarm für einen Ort
 - Orte → München → „Alarm“ über der Liste (bei wenig Platz nur eine Glocke). Preis über dem günstigsten, Hintergrundprüfung aus, speichern, nach einer Minute aktualisieren.
 = Benachrichtigung mit einer geöffneten Tankstelle im Umkreis. Der Knopf zeigt „≤ …“.
+## Alarm für den eigenen Standort
+- Orte → Stift → „Meinen Standort verwenden“, dann über der Liste „Alarm“, Text lesen, abbrechen.
+= Der Text sagt, dass im Hintergrund die zuletzt in der App bestimmte Position zählt.
 ## Alarm ändern und löschen
 - Beide Alarme öffnen, einen Cent ändern, speichern, später löschen.
 = Die Werte stimmen, nach dem Löschen ist der Knopf wieder neutral. Nach einer Änderung darf erneut eine Meldung kommen.
@@ -523,13 +638,24 @@
 = Während der Ruhezeit keine Meldung, danach kommt sie.
 ## Benachrichtigungen verboten
 - Mindestens ein Alarm muss da sein. In den Android-Einstellungen Benachrichtigungen für Spritpreise ausschalten, dann Ortsliste, Details der Tankstelle und Einstellungen → „Preisalarme“ ansehen. Danach wieder erlauben.
+- Vor dem erneuten Erlauben den Hinweis mit dem X schließen, dann die App beenden und neu öffnen.
 = Dort, wo ein Alarm besteht, steht „Alarme erreichen dich nicht: …“ mit „Erlauben“.
+= Geschlossen bleibt der Hinweis bis zum nächsten Start der App weg.
+## Alarm ohne Erlaubnis
+- Benachrichtigungen verbieten, einen neuen Alarm speichern. Fragt Android nach der Erlaubnis, ablehnen. Danach wieder erlauben und den Alarm löschen.
+= Kurz eingeblendet oder im Fenster steht, dass dich ohne Erlaubnis kein Alarm erreicht. Der Alarm wird trotzdem gespeichert.
 ## Preis beim Eintragen
 - Bei einer geöffneten Tankstelle „Hier getankt“ antippen, Liter 40 eintragen. Danach abbrechen.
 = Preis pro Liter steht grau mit „Preis von …, Stand …“, Bezahlt wird passend berechnet.
 ## Preis einer anderen Tankstelle
 - Zuerst den Reiter „Favoriten“ laden lassen. Dann im Tankbuch „Tankfüllung eintragen“ → „Tankstelle wählen“ → einen gerade geöffneten Favoriten nehmen (steht unter „Schon eingetragen“).
 = Der aktuelle Preis wird nur angeboten („… €/l übernehmen“) und erst nach dem Antippen eingetragen.
+## Günstigste Tankstelle übernehmen
+- Reiter „Orte“ → Berlin Mitte frisch laden. Im Tankbuch „Tankfüllung eintragen“, ohne Tankstelle zu wählen „… €/l übernehmen“ antippen. Danach abbrechen.
+= Preis und Tankstelle werden zusammen eingetragen.
+## Veraltete Preise in den Details
+- „Automatisch aktualisieren“ und „Preise im Hintergrund abfragen“ ausschalten. Eine Tankstelle öffnen, oben den runden Pfeil antippen und das Laden abwarten. Die App über eine Stunde verlassen, ohne sie zu beenden, und zurückkehren. Danach beides zurückstellen.
+= In den Details steht hinter „Stand …“ rot hinterlegt „veraltet“.
 ## Falschen Status melden: nur ansehen
 - Tankstelle mit gerade geladenem Preis → ⋮ → „Falschen Status melden“, Text lesen, „Abbrechen“.
 = Verständlicher Hinweis, an wen die Meldung geht.
@@ -540,6 +666,9 @@
 ## Tankstelle wird erkannt [kern]
 - Direkt an der Tankstelle „Tankfüllung eintragen“ öffnen. Vorher den genauen Standort erlauben und „Automatisch aktualisieren“ eingeschaltet lassen.
 = Nach höchstens einer Dreiviertelminute werden Tankstelle und Preis vorgeschlagen, mit „Automatisch erkannt, weil du dort bist“. Sie lassen sich entfernen.
+## Tankstelle in der Nähe wählen
+- An der Tankstelle „Tankfüllung eintragen“ öffnen und kurz warten. Auf die erkannte Tankstelle tippen, sonst auf „Tankstelle wählen (freiwillig)“.
+= Unter „In der Nähe“ steht die Tankstelle, an der du bist.
 ## Nicht raten
 - Dasselbe zu Hause und, wenn möglich, zwischen zwei nahen Tankstellen.
 = Keine automatische Tankstelle, wenn es nicht eindeutig ist.
@@ -558,9 +687,21 @@
 ## Widget Ort [kern]
 - Widget „Ort“ ablegen, Berlin Mitte und Diesel wählen.
 = Günstigste geöffnete Tankstellen dort, mit Dieselpreisen.
+## Widgets ohne Daten
+- 4-Kleine-Sicherung.json einlesen und beide Widgets ansehen und antippen. Die Auswahl des Orts mit der Zurück-Geste verlassen. Danach 2-Testsicherung-mit-Fotos.zip wieder einlesen und im Orts-Widget den runden Pfeil antippen.
+= Das Favoriten-Widget erklärt, dass du Tankstellen mit dem Stern markieren kannst, und öffnet die App. Das Orts-Widget bittet dich, einen Ort zu wählen, und führt zur Auswahl. Nach dem Wiedereinlesen steht dort zunächst „Noch keine Preise. …“, der Pfeil lädt sie.
+## Widget im Hintergrund
+- Mit eigenem Key: „Preise im Hintergrund abfragen“ einschalten und das Widget nach ein bis zwei Stunden ansehen. (Mit Demo auslassen.)
+= Die Uhrzeit im Widget ist neuer, ohne dass du etwas angetippt hast.
 ## Widget anpassen
 - Größe ändern (klein, breit, hoch). Danach gedrückt halten → Einstellungen/Stift → anderen Ort wählen.
 = Inhalt passt sich an, nichts ist abgeschnitten. Der neue Ort wird übernommen.
+## Leerer Ort in Widget und Shortcut
+- Das Orts-Widget auf „Nordsee (leer)“ stellen. In der App „Nordsee (leer)“ wählen und den Shortcut „Günstigste Tankstelle“ benutzen (vorher unter „Widgets und Shortcuts“ hinzufügen und über ⋮ → „Nach oben“ unter die ersten vier schieben). Danach das Widget zurück auf Berlin Mitte.
+= Im Widget steht „Keine geöffnete Tankstelle mit Preis gefunden.“, nach dem Shortcut „Hier gibt es gerade keinen Preis einer geöffneten Tankstelle.“
+## Überschrift und Tippen im Orts-Widget
+- Die Überschrift des Orts-Widgets antippen. Danach in der App das Blatt „Filter“ öffnen, zum Startbildschirm gehen und im Widget eine Tankstelle antippen.
+= Die Überschrift öffnet genau diesen Ort. Der Tipp auf die Tankstelle schließt das Blatt und zeigt die Details. Schließt eine Tankstelle bald, steht im Widget „Schließt um …“.
 ## Hintergrund
 - In der App Voll, Getönt und Transparent durchprobieren und jeweils das Widget ansehen, auch im dunklen Design.
 = Schrift bleibt lesbar (bei „Transparent“ abhängig vom Hintergrundbild).
@@ -573,24 +714,49 @@
 ## Shortcuts auswählen
 - „Widgets und Shortcuts“: zwei entfernen. „Günstigste Tankstelle“, „Ort suchen“, „Tanken: Zweitwagen“, einen Ort und einen Favoriten hinzufügen und jeweils über ⋮ → „Nach oben“ unter die ersten vier schieben.
 = Das Menü am App-Symbol zeigt dieselbe Reihenfolge, meist nur die ersten vier. Jeder Eintrag funktioniert.
+! „Günstigste Tankstelle“ ist schon da, wenn du den Schritt mit dem leeren Ort gemacht hast.
+## Keine Shortcuts
+- Alle Shortcuts entfernen, Text und App-Symbol ansehen, danach wieder hinzufügen.
+= In der App steht „Keine ausgewählt“, am App-Symbol fehlen die Einträge der App.
 ## Kachel [kern]
 - „Als Kachel hinzufügen“ antippen und bestätigen, dann Schnelleinstellungen öffnen und die Kachel antippen. Danach noch einmal „Als Kachel hinzufügen“.
 = Das Fenster „Tankfüllung eintragen“ öffnet sich. Beim zweiten Mal: „Die Kachel ist schon in den Schnelleinstellungen.“
+## Kachel bei offenem Eintrag
+- Im Tankbuch „Tankfüllung eintragen“ antippen und das neue Fenster halb ausfüllen. Dann Schnelleinstellungen herunterziehen und die Kachel „Tankfüllung eintragen“ antippen. Danach abbrechen.
+= Deine Eingaben stehen noch da, es öffnet sich kein zweites Fenster.
+## Sprache außerhalb der App
+- Sprache auf „English“ stellen, Widgets, Shortcuts und Kachel ansehen. Danach zurück auf „Deutsch“.
+= Alle drei zeigen englische Texte, danach wieder deutsche.
 ## Kachel bei gesperrtem Handy
 - Handy sperren, Schnelleinstellungen öffnen, Kachel antippen.
 = Erst nach dem Entsperren öffnet sich die App. Ohne Entsperren sind keine Daten zu sehen.
+## Kachel ohne Fahrzeuge
+- „Fahrzeuge verwenden“ ausschalten, „Widgets und Shortcuts“ ansehen und die Kachel antippen. Danach wieder einschalten.
+= Bei der Kachel steht, dass dafür „Fahrzeuge verwenden“ an sein muss. Shortcuts zum Tanken und Tankbuch fehlen solange im Menü und kommen danach zurück. Kein Absturz.
+## Shortcut ohne Ziel
+- Einen Shortcut für einen Ort auf den Startbildschirm ziehen, den Ort in der App entfernen, dann den Shortcut antippen.
+= Die App öffnet sich ohne Absturz oder Android sagt, dass der Shortcut nicht mehr verfügbar ist.
 
 # P Anzeige und Bedienung
 > 2-Testsicherung-mit-Fotos.zip eingelesen.
 ## Drehen [kern]
 - Handy drehen in: Orte, Details, Eintragefenster (halb ausgefüllt), Statistik, offene Dialoge.
 = Nichts geht verloren, nichts ist abgeschnitten, alles lässt sich noch erreichen.
+## Querformat benutzen
+- Im Querformat einmal durch Orte, Details, Tankbuch, Statistik und Einstellungen gehen.
+= Karte und Liste stehen nebeneinander, wo genug Platz ist. Alles lässt sich durchrollen, kein Knopf liegt außerhalb.
 ## Große Schrift
 - Android-Einstellungen → Schriftgröße auf das Maximum. Alle Reiter, Eintragefenster und Einstellungen ansehen. Danach zurückstellen.
 = Alles lesbar und bedienbar, Texte brechen um statt zu verschwinden.
+## Farben
+- In Android ein deutlich andersfarbiges Hintergrundbild oder andere Systemfarben wählen und die App öffnen.
+= Die Farben der App passen sich an, alles bleibt lesbar.
 ## Zurück-Geste [kern]
 - In Details, Statistik, allen Einstellungsseiten, Blättern und Dialogen mit der Zurück-Geste zurückgehen.
 = Immer eine Ebene zurück. Ist in „Orte“ eine Tankstelle ausgewählt, wird zuerst die Auswahl aufgehoben. Aus einem anderen Reiter geht es zum Start-Tab, erst von dort aus der App. Das Eintragefenster schließt dabei ohne zu speichern.
+## Reiter noch einmal antippen
+- In einer Unterseite der Einstellungen unten auf „Einstellungen“ tippen, in der Statistik unten auf „Tankbuch“.
+= Die Übersicht der Einstellungen und das Tankbuch erscheinen.
 ## Schnell und ungeduldig
 - Knöpfe schnell doppelt antippen (Speichern, Fahrzeug hinzufügen, Details), rasch zwischen Reitern wechseln.
 = Keine doppelten Einträge, keine doppelten Fenster, kein Absturz.
@@ -618,11 +784,23 @@
 ## Neuinstallation [kern]
 - 2-Testsicherung-mit-Fotos.zip einlesen. „Automatische Sicherungen verschlüsseln“ einschalten. Wird dabei ein Passwort verlangt, Mein-Testpasswort-2 festlegen.
 - „Automatisch sichern“ einschalten. Fragt die App nach einem Ordner, einen neuen Ordner „Neuinstallation“ anlegen und wählen. Fragt sie nicht, danach auf „Ordner“ tippen und ihn dort wählen. „Jetzt sichern“.
-- App deinstallieren, neu installieren, Demo starten. „Automatisch sichern“ einschalten, denselben Ordner wählen, Mein-Testpasswort-2 eingeben, „Sicherung aus dem Ordner einlesen“, neuesten Stand wählen.
+- App deinstallieren, neu installieren, Demo starten. „Automatisch sichern“ einschalten, denselben Ordner wählen, Mein-Testpasswort-2 eingeben. Solange die App leer ist, „Jetzt sichern“ antippen und probeweise das Widget „Ort“ auf dem Startbildschirm ablegen. Danach „Sicherung aus dem Ordner einlesen“, neuesten Stand wählen.
+= In der leeren App: „Es gibt noch nichts zu sichern.“ und beim Widget „Noch keine Orte“ mit „App öffnen“.
 = Die App zeigt „Vorhandenes Passwort eingeben“. Danach ist alles wieder da, samt Kassenbons. Der Stand heißt jetzt „Anderes Gerät oder frühere Installation“, das ist richtig. Nur der API-Key muss neu eingetragen werden.
 ## Sicherungen ohne Verschlüsselung
-- „Automatisch sichern“ ausschalten, App noch einmal deinstallieren und installieren, Demo starten, 1-Testsicherung.json einlesen. „Automatisch sichern“ mit einem neuen leeren Ordner einschalten und bei der Passwortfrage „Ohne Verschlüsselung“ wählen.
-= Es wird sofort gesichert. Der Stand trägt in der Liste nicht den Vermerk „Verschlüsselt“.
+- „Automatisch sichern“ ausschalten, App noch einmal deinstallieren und installieren, Demo starten, 1-Testsicherung.json einlesen. „Automatisch sichern“ mit einem neuen leeren Ordner einschalten.
+- Bei der Passwortfrage zuerst „Abbrechen“. Übersicht der Einstellungen ansehen und „Sicherung aus dem Ordner einlesen“ antippen. Danach „Passwort festlegen“ → „Ohne Verschlüsselung“.
+= Nach dem Abbrechen steht „Es wird noch nicht gesichert: …“, auch die Übersicht weist darauf hin. Im Ordner liegen noch keine automatischen Sicherungen.
+= Danach wird sofort gesichert, der Stand trägt nicht den Vermerk „Verschlüsselt“.
+## Fremder Stand ohne eigenes Passwort
+- „Automatisch sichern“ ausschalten, App deinstallieren und installieren, Demo starten, 1-Testsicherung.json einlesen. „Automatisch sichern“ einschalten, „Fremder-Sicherungsordner“ wählen, die Passwortfrage abbrechen. „Sicherung aus dem Ordner einlesen“, Stand vom 18.10.2026, Testpasswort-2026.
+= „Bitte erst das Passwort für deine Sicherungen eingeben oder festlegen …“. Die Daten bleiben, wie sie waren.
+## Fremder Ordner bei neuer Installation
+- „Automatisch sichern“ ausschalten, App deinstallieren und installieren, Demo starten. „Automatisch sichern“ einschalten, „Fremder-Sicherungsordner“ wählen, im Fenster „Anderes Passwort festlegen“ und Mein-Testpasswort-3 vergeben. Danach 2-Testsicherung-mit-Fotos.zip einlesen und „Jetzt sichern“.
+= Solange die App leer ist, gibt es noch nichts zu sichern. Danach liegt ein neuer eigener Stand neben den drei fremden vom 18.10., 29.11. und 21.12.2026 und denen aus Abschnitt L. Die drei fremden öffnet weiter nur Testpasswort-2026.
+## Sicherung mit eingeschalteter Automatik auf neuem Gerät
+- Bei eingeschalteter automatischer Sicherung „Sicherung speichern“ (ohne Verschlüsselung). App deinstallieren und installieren, Demo starten, diese Datei einlesen, „Daten und Info“ ansehen.
+= Die App sagt, dass die automatische Sicherung an ist, auf diesem Gerät aber der Ordner fehlt, und bietet an, ihn zu wählen.
 ## Update
 - Spritpreise-1.11.apk über die vorhandene App installieren.
 = Installation klappt ohne Fehlermeldung, alle Daten bleiben.
