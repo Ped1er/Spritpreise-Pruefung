@@ -1,6 +1,6 @@
 # Spritpreise: Prüfanleitung und Testdateien
 
-Alles, um die Android-App [Spritpreise](https://github.com/Ped1er/Spritpreise) (Version 1.11) von Hand über die Oberfläche zu prüfen.
+Alles, um die Android-App [Spritpreise](https://github.com/Ped1er/Spritpreise) (Version 1.12) von Hand über die Oberfläche zu prüfen.
 
 > [!NOTE]
 > Ein privates Projekt, vollständig mit KI (Claude) erstellt. Nutzung auf eigene Verantwortung, ohne Garantie und ohne Anspruch auf Support.
@@ -10,7 +10,7 @@ Alles, um die Android-App [Spritpreise](https://github.com/Ped1er/Spritpreise) (
 ## So geht es
 
 1. Repo über „Code“ → „Download ZIP“ laden und entpacken.
-2. Die APK von der [Release-Seite](https://github.com/Ped1er/Spritpreise/releases/tag/v1.11) laden und in den Ordner `Spritpreise-Test` legen.
+2. Die APK von der [Release-Seite](https://github.com/Ped1er/Spritpreise/releases/tag/v1.12) laden und in den Ordner `Spritpreise-Test` legen.
 3. `Anleitung.html` am PC im Browser öffnen und den Schritten folgen.
 
 Die Anleitung funktioniert ohne Internet. Eingaben bleiben im eigenen Browser und werden nirgendwohin gesendet. Sie erklärt auch, wie man Fehler gut protokolliert.

@@ -6,11 +6,11 @@
 ! Bitte die ganze Prüfung nur im Testprofil machen, nie mit deiner echten App. Die App merkt sich den Sicherungsordner: In deinem Hauptprofil würden Testdaten in deine echten Sicherungen gelangen und alte Stände gelöscht.
 ## Testdateien aufs Handy kopieren [kern]
 - Handy per USB anschließen, am Handy „Dateiübertragung“ wählen und den Ordner „Spritpreise-Test“ in den Ordner „Download“ kopieren. Das gewählte Nutzerprofil muss dabei aktiv sein.
-= In der Dateien-App liegen unter Download/Spritpreise-Test vier Ordner: Sicherungen, Fremder-Sicherungsordner, Tankbuch-CSV, Kassenbons. Dazu die Datei Spritpreise-1.11.apk.
+= In der Dateien-App liegen unter Download/Spritpreise-Test vier Ordner: Sicherungen, Fremder-Sicherungsordner, Tankbuch-CSV, Kassenbons. Dazu die Datei Spritpreise-1.12.apk.
 ## App installieren [kern]
-- In der Dateien-App auf Spritpreise-1.11.apk tippen und installieren. Fragt Android nach der Erlaubnis, diese für die Dateien-App erteilen.
+- In der Dateien-App auf Spritpreise-1.12.apk tippen und installieren. Fragt Android nach der Erlaubnis, diese für die Dateien-App erteilen.
 = Die App lässt sich installieren und erscheint in der App-Übersicht.
-! Deine Daten bleiben getrennt. Ist im Hauptprofil noch eine ältere Version installiert, wird sie dabei aber ebenfalls auf 1.11 aktualisiert.
+! Deine Daten bleiben getrennt. Ist im Hauptprofil noch eine ältere Version installiert, wird sie dabei aber ebenfalls auf 1.12 aktualisiert.
 ## Automatisches Drehen und Symbole
 - In den Schnelleinstellungen das automatische Drehen einschalten. Merke dir die Symbole der App ohne Beschriftung: runder Pfeil = Preise aktualisieren, Stift neben den Ortsreitern = Orte verwalten, Auto = Fahrzeug wechseln, ⋮ = weitere Aktionen, Auge = wieder anzeigen, X = entfernen oder schließen.
 = Beim Drehen des Handys dreht sich die Anzeige mit.
@@ -28,7 +28,7 @@
 = Hinweis „Das ist kein vollständiger Key. …“ direkt am Feld. Beim Weitertippen verschwindet er.
 ## Falscher, aber vollständiger Key
 - 12345678-1234-1234-1234-123456789abc eingeben und prüfen lassen.
-= Meldung, dass der API-Key nicht akzeptiert wurde. Du bleibst auf dieser Seite. (Ohne Internet würde die App den Key ungeprüft übernehmen.)
+= Meldung, dass Tankerkönig den API-Key abgelehnt hat. Du bleibst auf dieser Seite. (Ohne Internet würde die App den Key ungeprüft übernehmen.)
 ## Kostenlosen Key beantragen
 - Den Knopf antippen, Seite ansehen, zurück zur App.
 = Der Browser öffnet die Anmeldeseite von Tankerkönig. Nichts ausfüllen.
@@ -533,7 +533,7 @@
 = Auswahl bleibt gespeichert. Die Wirkung prüfst du in Abschnitt O.
 ## Über
 - „Daten und Info“ ganz unten: Version und Links prüfen, „Was ist wo enthalten?“ lesen.
-= Version 1.11, die Links öffnen die richtigen Seiten. Die Texte sind ohne Vorwissen verständlich.
+= Version 1.12, die Links öffnen die richtigen Seiten. Die Texte sind ohne Vorwissen verständlich.
 
 # L Sichern und Verschlüsseln
 > 2-Testsicherung-mit-Fotos.zip neu einlesen. Lege in Download/Spritpreise-Test einen leeren Ordner „Meine-Sicherungen“ an (geht auch direkt in der Ordnerauswahl).
@@ -610,7 +610,7 @@
 ! Die Testsicherung enthält zwei Alarme für Berlin (E10 ab 1,659 €). Eine Meldung dafür ist echt und kein Fehler.
 ## Abgelehnter Key
 - Flugmodus ein und WLAN aus. Unter API-Key 12345678-1234-1234-1234-123456789abc eintragen. Verbindung wieder einschalten, eine Tankstelle in den Favoriten öffnen und dort oben den runden Pfeil antippen (bei einer Wartekarte den Ablauf abwarten). Danach über „Key ändern“ deinen eigenen Key wieder eintragen.
-= Ohne Internet übernimmt die App den Key ungeprüft. Danach meldet sie, dass er nicht akzeptiert wurde, und „Key ändern“ führt direkt zur Eingabe.
+= Ohne Internet übernimmt die App den Key ungeprüft. Danach steht in den Details, bei „Favoriten“ und bei „Orte“ derselbe Hinweis „Tankerkönig hat deinen API-Key abgelehnt. Bitte prüfe ihn.“, auch nach einem Neustart der App. „Key ändern“ führt direkt zur Eingabe.
 ! Orte lassen sich auch mit falschem Key laden, Tankerkönig prüft ihn dort nicht.
 ## Preise vergleichen [kern]
 - Eine Tankstelle in deiner Nähe öffnen und mit einer anderen Spritpreis-Quelle vergleichen.
@@ -623,7 +623,7 @@
 = Keine zweite Meldung für denselben Alarm, solange der Preis darunter bleibt.
 ## Alarm für einen Ort
 - Orte → München → „Alarm“ über der Liste (bei wenig Platz nur eine Glocke). Preis über dem günstigsten, Hintergrundprüfung aus, speichern, nach einer Minute aktualisieren.
-= Benachrichtigung mit einer geöffneten Tankstelle im Umkreis. Der Knopf zeigt „≤ …“.
+= Benachrichtigung mit einer geöffneten Tankstelle im Umkreis. Der Knopf zeigt „≤ …“ (bei wenig Platz nur die ausgefüllte Glocke).
 ## Alarm für den eigenen Standort
 - Orte → Stift → „Meinen Standort verwenden“, dann über der Liste „Alarm“, Text lesen, abbrechen.
 = Der Text sagt, dass im Hintergrund die zuletzt in der App bestimmte Position zählt.
@@ -643,7 +643,7 @@
 = Geschlossen bleibt der Hinweis bis zum nächsten Start der App weg.
 ## Alarm ohne Erlaubnis
 - Benachrichtigungen verbieten, einen neuen Alarm speichern. Fragt Android nach der Erlaubnis, ablehnen. Danach wieder erlauben und den Alarm löschen.
-= Kurz eingeblendet oder im Fenster steht, dass dich ohne Erlaubnis kein Alarm erreicht. Der Alarm wird trotzdem gespeichert.
+= Im Fenster steht, dass dich ohne Erlaubnis kein Alarm erreicht. Der Hinweis bleibt, bis du ihn schließt. Der Alarm wird trotzdem gespeichert.
 ## Preis beim Eintragen
 - Bei einer geöffneten Tankstelle „Hier getankt“ antippen, Liter 40 eintragen. Danach abbrechen.
 = Preis pro Liter steht grau mit „Preis von …, Stand …“, Bezahlt wird passend berechnet.
@@ -687,6 +687,9 @@
 ## Widget Ort [kern]
 - Widget „Ort“ ablegen, Berlin Mitte und Diesel wählen.
 = Günstigste geöffnete Tankstellen dort, mit Dieselpreisen.
+## Widget Ort mit sehr großer Schrift
+- In den Android-Einstellungen die größte Schrift wählen. Ein weiteres Widget „Ort“ ablegen, in der Auswahl bis ganz nach unten und wieder nach oben rollen und dabei mehrere Orte nacheinander antippen, dann „Fertig“. Schrift danach zurückstellen und das zusätzliche Widget entfernen.
+= Immer ist genau der angetippte Ort markiert, die App stürzt nicht ab.
 ## Widgets ohne Daten
 - 4-Kleine-Sicherung.json einlesen und beide Widgets ansehen und antippen. Die Auswahl des Orts mit der Zurück-Geste verlassen. Danach 2-Testsicherung-mit-Fotos.zip wieder einlesen und im Orts-Widget den runden Pfeil antippen.
 = Das Favoriten-Widget erklärt, dass du Tankstellen mit dem Stern markieren kannst, und öffnet die App. Das Orts-Widget bittet dich, einen Ort zu wählen, und führt zur Auswahl. Nach dem Wiedereinlesen steht dort zunächst „Noch keine Preise. …“, der Pfeil lädt sie.
@@ -802,7 +805,7 @@
 - Bei eingeschalteter automatischer Sicherung „Sicherung speichern“ (ohne Verschlüsselung). App deinstallieren und installieren, Demo starten, diese Datei einlesen, „Daten und Info“ ansehen.
 = Die App sagt, dass die automatische Sicherung an ist, auf diesem Gerät aber der Ordner fehlt, und bietet an, ihn zu wählen.
 ## Update
-- Spritpreise-1.11.apk über die vorhandene App installieren.
+- Spritpreise-1.12.apk über die vorhandene App installieren.
 = Installation klappt ohne Fehlermeldung, alle Daten bleiben.
 
 # Z Abschluss

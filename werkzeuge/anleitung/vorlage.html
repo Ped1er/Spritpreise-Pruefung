@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spritpreise 1.11 prüfen</title>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spritpreise 1.12 prüfen</title>
 <style>
 :root{color-scheme:light dark;--bg:#f6f7f6;--fl:#fff;--tx:#1b211e;--ne:#59635d;--li:#d5dbd7;--ak:#17624a;--ok:#1c7043;--fe:#b3261e;--fes:#fdf0ee;--wa:#7a5200;--was:#fdf5e2}
 @media(prefers-color-scheme:dark){:root{--bg:#141816;--fl:#1d2320;--tx:#e6ebe8;--ne:#a3aea8;--li:#38413c;--ak:#7fd0b0;--ok:#7bd29b;--fe:#ffb4ab;--fes:#372020;--wa:#f0c56c;--was:#2f2816}}
@@ -35,14 +35,14 @@ body.kernnur .st[data-t]:not(.kern){display:none}
 @media(max-width:900px){.rahmen{grid-template-columns:minmax(0,1fr)}nav{position:static;height:auto;border:0;border-bottom:1px solid var(--li)}main{padding:24px 16px 190px}.zwei,.vergleich,.umg,.form:not([hidden]){grid-template-columns:minmax(0,1fr)}}
 @media print{nav,.leiste{display:none}.rahmen{display:block}main{padding:0}.st{break-inside:avoid}body{font-size:11pt;background:#fff;color:#000}.wahl input{display:none}}
 </style></head><body><div class="rahmen"><nav aria-label="Abschnitte"><a href="#PROT"><b>!</b><span>Fehler protokollieren</span><i></i></a>@@NAV@@<a href="#W"><b>+</b><span>Weitere Funde</span><i></i></a></nav><main>
-<div>@@KOPF@@<h2 style="margin-top:28px">Deine Umgebung</h2><p>Einmal ausfüllen. Es steht dann über deinem Protokoll.</p><div class="umg"><label>Gerät<input data-u="Gerät" placeholder="Pixel 9"></label><label>Android/GrapheneOS-Version<input data-u="System"></label><label>App-Version<input data-u="App" placeholder="1.11"></label></div></div>
+<div>@@KOPF@@<h2 style="margin-top:28px">Deine Umgebung</h2><p>Einmal ausfüllen. Es steht dann über deinem Protokoll.</p><div class="umg"><label>Gerät<input data-u="Gerät" placeholder="Pixel 9"></label><label>Android/GrapheneOS-Version<input data-u="System"></label><label>App-Version<input data-u="App" placeholder="1.12"></label></div></div>
 <div class="prot" id="PROT">@@PROT@@</div>
 @@BODY@@
 <section class="weitere" id="W"><h2>Weitere Funde</h2><p class="intro">Für alles, was zu keinem Schritt passt.</p><div id="funde"></div><button id="neu">Weiteren Fund eintragen</button></section>
 </main></div>
 <div class="leiste"><span id="stand" role="status"></span><label><input type="checkbox" id="kern"> Nur Kernpunkte</label><button id="weiter">Nächster offener Schritt</button><button id="kopie" class="haupt">Protokoll kopieren</button><button id="datei">Protokoll speichern</button><button id="sich">Stand sichern</button><button id="lad">Stand laden</button><input type="file" id="ein" accept=".json" hidden></div>
 <script>
-const K='spritpreise-pruefung-1.11',$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const K='spritpreise-pruefung-1.12',$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 let D={s:{},f:{},w:[],u:{},kern:false};try{D=Object.assign(D,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
 let ohne=false;const save=()=>{try{localStorage.setItem(K,JSON.stringify(D));ohne=false}catch(e){ohne=true}zaehl()};
 const F=[['was','Was ist passiert? (Meldungen im Wortlaut)','t'],['weg','Wie kommt man dahin? (nur, wenn anders als im Schritt)','t'],['oft','Wie oft?',['','Immer','Manchmal','Nur einmal','Nicht noch einmal versucht']],['arg','Wie schlimm?',['','Schwer','Mittel','Leicht']],['foto','Bildschirmfoto (Name oder Uhrzeit)','i'],['zeit','Uhrzeit (bei Absturz)','i'],['um','Besondere Umstände','i']];
@@ -52,7 +52,7 @@ const sicht=()=>$$('.st[data-t]').filter(a=>!D.kern||a.classList.contains('kern'
 function zaehl(){const l=sicht(),n=l.filter(a=>D.s[a.id]).length,f=$$('.st[data-t]').filter(a=>D.s[a.id]==='fehler').length+D.w.length;$('#stand').textContent=`${n} von ${l.length} erledigt, ${f} ${f===1?'Fund':'Funde'}`+(ohne?' – Achtung: Browser speichert nicht, bitte „Stand sichern“ benutzen':'');
 $$('nav i[data-n]').forEach(i=>{const x=l.filter(a=>a.parentElement.id===i.dataset.n),d=x.filter(a=>D.s[a.id]).length;i.textContent=d+'/'+x.length;i.className=x.some(a=>D.s[a.id]==='fehler')?'schlecht':d===x.length?'voll':''})}
 function funde(){const b=$('#funde');b.replaceChildren();D.w.forEach((o,i)=>{const d=document.createElement('div');d.className='st fehler';const h=document.createElement('header'),t=document.createElement('h3');t.textContent='Fund W'+(i+1);const x=document.createElement('button');x.textContent='Entfernen';x.onclick=()=>{if(confirm('Diesen Fund entfernen?')){D.w.splice(i,1);save();funde()}};h.append(t,x);const f=document.createElement('div');f.className='form';d.append(h,f);form(f,o);b.append(d)})}
-function text(){const z=['Prüfprotokoll Spritpreise 1.11','Erstellt: '+new Date().toLocaleString('de-DE')];for(const[k,v]of Object.entries(D.u))if(v)z.push(k+': '+v);const a=$$('.st[data-t]'),c=v=>a.filter(x=>D.s[x.id]===v);z.push(`Ergebnis: ${c('ok').length} OK, ${c('fehler').length} Fehler, ${c('aus').length} ausgelassen, ${a.filter(x=>!D.s[x.id]).length} offen, ${D.w.length} weitere Funde`,'');
+function text(){const z=['Prüfprotokoll Spritpreise 1.12','Erstellt: '+new Date().toLocaleString('de-DE')];for(const[k,v]of Object.entries(D.u))if(v)z.push(k+': '+v);const a=$$('.st[data-t]'),c=v=>a.filter(x=>D.s[x.id]===v);z.push(`Ergebnis: ${c('ok').length} OK, ${c('fehler').length} Fehler, ${c('aus').length} ausgelassen, ${a.filter(x=>!D.s[x.id]).length} offen, ${D.w.length} weitere Funde`,'');
 const ein=(t,o)=>{z.push('## '+t);for(const[k,l]of F)if(o[k])z.push('- '+l.replace(/ \(.*/,'')+' '+o[k].trim().replace(/\n/g,'\n  '));if(!F.some(([k])=>o[k]))z.push('- (keine Beschreibung)');z.push('')};
 c('fehler').forEach(x=>ein(x.id+' '+x.dataset.t,D.f[x.id]||{}));D.w.forEach((o,i)=>ein('W'+(i+1)+' Weiterer Fund',o));if(!c('fehler').length&&!D.w.length)z.push('Keine Fehler gefunden.','');
 if(c('aus').length)z.push('Ausgelassen: '+c('aus').map(x=>x.id).join(', '));const o=a.filter(x=>!D.s[x.id]);if(o.length)z.push('Offen: '+o.map(x=>x.id).join(', '));return z.join('\n')+'\n'}
